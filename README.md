@@ -1,6 +1,6 @@
 <!-- Adapted layout: animated SVG panels for every section. -->
 <p align="center">
-  <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Tanmoy Majumder, builder at GDL Technologies. I build a programming language, Android apps and AI tools, in public." />
+  <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Tanmoy Majumder, independent developer. I build a programming language, Android apps and AI tools, in public." />
 </p>
 
 <img src="./assets/about-life.svg?v=1" width="100%" alt="Programming languages, Android and AI apps, building in public. Beyond work: making reels, voice experiments, and open source." />
@@ -12,19 +12,20 @@
 | Project | What it does | Focus |
 | :--- | :--- | :--- |
 | [**TechScript**](https://github.com/Tcode-Motion/techscript) | Plain English programming language with a native Rust compiler, WebForge and AppForge. Also on [PyPI](https://pypi.org/project/techscript-lang/) | Language + Systems |
+| [**ProGit**](https://github.com/Tcode-Motion/progit) | Reclaim disk space by storing projects through GitHub, with encrypted backups for sensitive files. CLI v0.1.0 for Windows, macOS and Linux | Rust |
 | [**NovOS**](https://github.com/Tcode-Motion/NovOS) | Cinematic browser operating system with 40 plus built-in apps and the Nova AI assistant. [Live demo](https://tcode-motion.github.io/NovOS/) | Web Experience |
-| [**KinotiX**](https://github.com/Tcode-Motion/KinotiX) | 4K live and 3D wallpaper app, live on Google Play | Android |
-| [**Satvora&nbsp;AI**](https://github.com/Tcode-Motion/Satvora-AI) | AI food intelligence for Indian lifestyles | AI + Health |
+| [**KinotiX**](https://github.com/Tcode-Motion/kinotix) | 4K live and 3D wallpaper app, live on Google Play | Android |
+| [**Satvora&nbsp;AI**](https://github.com/Tcode-Motion/satvora) | AI food intelligence for Indian lifestyles | AI + Health |
 | [**Vortyx**](https://github.com/Tcode-Motion/Vortyx) | Android media downloader and download manager, Material 3 UI | Android |
 | [**WallVault**](https://github.com/Tcode-Motion/os-wallpapers) | 600 plus curated OS wallpapers across 14 categories, instant search | Tauri + React |
-| [**MiniVibe&nbsp;Music**](https://github.com/Tcode-Motion/MiniVibe) | Offline music player with EQ and lyrics | Android |
+| [**MiniVibe&nbsp;Music**](https://github.com/Tcode-Motion/minivibe-offline-music-player) | Offline music player with EQ and lyrics | Android |
 | [**VoiceForge**](https://github.com/Tcode-Motion/VoiceForge) | Clone your own voice on your own computer, fully offline | Python + AI |
 | [**Computer&nbsp;Part&nbsp;Map**](https://github.com/Tcode-Motion/computer-part-map) | Interactive hardware encyclopedia with 70 plus pages and visual component explorer | Web |
 | [**Arc&nbsp;Reactor&nbsp;3D**](https://github.com/Tcode-Motion/arc-reactor-3d) | Scroll-driven Iron Man Arc Reactor with HUD overlays | 3D Web |
 | [**Solar&nbsp;System&nbsp;3D**](https://github.com/Tcode-Motion/solar-system) | Interactive 3D solar system with orbital mechanics and WebGL lighting | 3D Web |
-| [**AR&nbsp;Keyboard**](https://github.com/Tcode-Motion/AR-Keyboard) | Augmented reality virtual keyboard that runs in any smartphone browser | AR + Web |
+| [**AR&nbsp;Keyboard**](https://github.com/Tcode-Motion/AR-Keyboard) | Augmented reality virtual keyboard for desktop, built with Python and OpenCV | AR + Python |
 
-<img src="./assets/id-dashboard.svg?v=1" width="100%" alt="Tanmoy's builder ID and public dashboard. 24 public repositories, 86 received repo stars, 10 followers. Snapshot: November 9, 2026." />
+<img src="./assets/id-dashboard.svg?v=2" width="100%" alt="Tanmoy's builder ID and public dashboard. 38 public repositories, 119 received repo stars, 13 followers. Snapshot: December 31, 2026." />
 
 <img src="./assets/skills.svg?v=1" width="100%" alt="Skills at a glance: JavaScript and TypeScript expert, Three.js and 3D web expert, HTML, CSS and Tailwind expert, React, Next.js, Python, Node.js, Kotlin, Jetpack Compose, WebGL and GLSL advanced, Rust, Egui, Tauri and Linux proficient." />
 
